@@ -1,0 +1,12 @@
+{
+  "type": "origins:self_action_on_kill",
+  "cooldown": 0,
+  "entity_action": {
+    "type": "origins:execute_command",
+    "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_emeralds"
+  },
+  "target_condition": {
+    "type": "origins:entity_type",
+    "entity_type": "minecraft:villager"
+  }
+}

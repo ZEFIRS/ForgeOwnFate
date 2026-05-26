@@ -1,0 +1,176 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+            "bar_index": 17,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/farmer_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "food": {
+        "type": "origins:modify_food",
+        "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+                "tag": "forgeownfate:crops"
+            }
+        },
+        "food_modifier": {
+            "id": "forgeownfate:increased_food_points",
+            "operation": "addition",
+            "value": 2.0
+        },
+        "saturation_modifier": {
+            "id": "forgeownfate:increased_saturation_points",
+            "operation": "addition",
+            "value": 1
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "wheat": {
+        "type": "origins:action_on_block_break",
+        "block_action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:item ~ ~ ~ {Item:{id:\"minecraft:wheat\",Count:1}}"
+        },
+        "block_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:block",
+                    "block": "minecraft:wheat"
+                },
+                {
+                    "type": "origins:block_state",
+                    "property": "age",
+                    "comparison": ">=",
+                    "compare_to": 7
+                }
+            ]
+        },
+        "only_when_harvested": true,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "carrot": {
+        "type": "origins:action_on_block_break",
+        "block_action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:item ~ ~ ~ {Item:{id:\"minecraft:carrot\",Count:1}}"
+        },
+        "block_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:block",
+                    "block": "minecraft:carrots"
+                },
+                {
+                    "type": "origins:block_state",
+                    "property": "age",
+                    "comparison": ">=",
+                    "compare_to": 7
+                }
+            ]
+        },
+        "only_when_harvested": true,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "potato": {
+        "type": "origins:action_on_block_break",
+        "block_action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:item ~ ~ ~ {Item:{id:\"minecraft:potato\",Count:1}}"
+        },
+        "block_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:block",
+                    "block": "minecraft:potatoes"
+                },
+                {
+                    "type": "origins:block_state",
+                    "property": "age",
+                    "comparison": ">=",
+                    "compare_to": 7
+                }
+            ]
+        },
+        "only_when_harvested": true,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "beetroot": {
+        "type": "origins:action_on_block_break",
+        "block_action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:item ~ ~ ~ {Item:{id:\"minecraft:beetroot\",Count:1}}"
+        },
+        "block_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:block",
+                    "block": "minecraft:beetroots"
+                },
+                {
+                    "type": "origins:block_state",
+                    "property": "age",
+                    "comparison": ">=",
+                    "compare_to": 3
+                }
+            ]
+        },
+        "only_when_harvested": true,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/farmer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    }
+}

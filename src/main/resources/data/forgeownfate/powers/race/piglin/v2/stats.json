@@ -1,0 +1,30 @@
+{
+  "type": "origins:multiple",
+  "vitality": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:vitality",
+      "operation": "addition",
+      "value": 10,
+      "name": "ForgeOwnFate Illager vitality"
+    }
+  },
+  "strength": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:strength",
+      "operation": "addition",
+      "value": 5,
+      "name": "ForgeOwnFate Illager strength"
+    }
+  },
+  "endurance": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:endurance",
+      "operation": "addition",
+      "value": 2,
+      "name": "ForgeOwnFate Illager endurance"
+    }
+  }
+}

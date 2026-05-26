@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/weapon/strong_axe",
+        "slot": "mainhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Strong:",
+            "color": "gold",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Stuns target, usees extra durability.",
+            "color": "gold",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

@@ -1,0 +1,16 @@
+{
+  "type": "origins:self_action_on_kill",
+  "hidden": true,
+  "cooldown": 0,
+  "entity_action": {
+    "type": "origins:change_resource",
+    "resource": "forgeownfate:race/piglin/screech_resource",
+    "change": 40
+  },
+  "condition": {
+    "type": "origins:resource",
+    "resource": "forgeownfate:race/piglin/screech_resource",
+    "comparison": ">",
+    "compare_to": 0
+  }
+}

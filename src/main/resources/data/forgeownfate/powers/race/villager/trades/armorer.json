@@ -1,0 +1,182 @@
+{
+    "type": "origins:multiple",
+    "resource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 0,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/armorer_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+    },
+    "apply_reforge": {
+        "type": "forgeownfate:armor_reforge",
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "chelm": {
+        "type": "origins:recipe",
+        "recipe": {
+            "id": "forgeownfate:chelm",
+            "group": "chain_armor",
+            "type": "minecraft:crafting_shaped",
+            "pattern": [
+                "CCC",
+                "C C"
+            ],
+            "key": {
+                "C": {
+                    "item": "minecraft:chain"
+                }
+            },
+            "result": {
+                "item": "minecraft:chainmail_helmet",
+                "count": 1
+            }
+        }
+    },
+    "cchest": {
+        "type": "origins:recipe",
+        "recipe": {
+            "id": "forgeownfate:cchest",
+            "group": "chain_armor",
+            "type": "minecraft:crafting_shaped",
+            "pattern": [
+                "C C",
+                "CCC",
+                "CCC"
+            ],
+            "key": {
+                "C": {
+                    "item": "minecraft:chain"
+                }
+            },
+            "result": {
+                "item": "minecraft:chainmail_chestplate",
+                "count": 1
+            }
+        }
+    },
+    "clegg": {
+        "type": "origins:recipe",
+        "recipe": {
+            "id": "forgeownfate:clegg",
+            "group": "chain_armor",
+            "type": "minecraft:crafting_shaped",
+            "pattern": [
+                "CCC",
+                "C C",
+                "C C"
+            ],
+            "key": {
+                "C": {
+                    "item": "minecraft:chain"
+                }
+            },
+            "result": {
+                "item": "minecraft:chainmail_leggings",
+                "count": 1
+            }
+        }
+    },
+    "cboot": {
+        "type": "origins:recipe",
+        "recipe": {
+            "id": "forgeownfate:cboots",
+            "group": "chain_armor",
+            "type": "minecraft:crafting_shaped",
+            "pattern": [
+                "C C",
+                "C C"
+            ],
+            "key": {
+                "C": {
+                    "item": "minecraft:chain"
+                }
+            },
+            "result": {
+                "item": "minecraft:chainmail_boots",
+                "count": 1
+            }
+        }
+    },
+    "block_chelm": {
+        "type": "origins:modify_crafting",
+        "recipe": "forgeownfate:chelm",
+        "result": {
+            "item": "minecraft:air"
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "block_cchest": {
+        "type": "origins:modify_crafting",
+        "recipe": "forgeownfate:cchest",
+        "result": {
+            "item": "minecraft:air"
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "block_clegg": {
+        "type": "origins:modify_crafting",
+        "recipe": "forgeownfate:clegg",
+        "result": {
+            "item": "minecraft:air"
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "block_cboot": {
+        "type": "origins:modify_crafting",
+        "recipe": "forgeownfate:cboots",
+        "result": {
+            "item": "minecraft:air"
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/armorer_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    }
+}

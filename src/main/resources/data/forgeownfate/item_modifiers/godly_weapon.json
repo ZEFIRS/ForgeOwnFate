@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/weapon/godly",
+        "slot": "mainhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Godly:",
+            "color": "blue",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "+6 damage to undead -4 damage to animals.",
+            "color": "blue",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

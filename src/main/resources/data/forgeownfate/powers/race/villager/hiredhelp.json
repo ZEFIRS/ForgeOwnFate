@@ -1,0 +1,16 @@
+{
+	"type": "origins:active_self",
+	"entity_action": {
+        "type": "origins:spawn_entity",
+		"entity_type": "minecraft:iron_golem"
+	},
+	"key": {
+		"key": "key.origins.secondary_active"
+	},
+	"hud_render": {
+		"should_render": true,
+		"sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+		"bar_index": 0
+	},
+	"cooldown": 6000
+}

@@ -1,0 +1,9 @@
+{
+    "type": "origins:action_over_time",
+    "interval": 3600,
+    "hidden": true,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "function forgeownfate:race/human/resolve_regen"
+    }
+}

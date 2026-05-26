@@ -1,0 +1,15 @@
+{
+    "type": "origins:modify_damage_taken",
+    "bientity_condition": {
+        "type": "origins:actor_condition",
+        "condition": {
+            "type": "origins:in_tag",
+            "tag": "forgeownfate:undead"
+        }
+    },
+    "modifier": {
+        "id": "forgeownfate:necro_weakness",
+        "operation": "multiply_total_multiplicative",
+        "value": 1
+    }
+}

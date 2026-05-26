@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/weapon/forceful",
+        "slot": "mainhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Forceful:",
+            "color": "green",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "+2 knockback, chance to knock you back too.",
+            "color": "green",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

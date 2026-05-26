@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/tool/mystic",
+        "slot": "offhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Mystic:",
+            "color": "green",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Takes the durability damage of mainhand tool if in offhand, unbreaking doesn't work.",
+            "color": "green",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/tool/telekinesis",
+        "slot": "offhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Telekinesis:",
+            "color": "green",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "you pickup what you mine straight away, sometimes spawns a rugue item that refuses to pickup",
+            "color": "green",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

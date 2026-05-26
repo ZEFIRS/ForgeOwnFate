@@ -1,0 +1,96 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 12,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/cleric_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/cleric_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "positive": {
+        "type": "origins:modify_status_effect_duration",
+        "status_effects": [
+                "minecraft:speed",
+                "minecraft:haste",
+                "minecraft:strength",
+                "minecraft:instant_health",
+                "minecraft:jump_boost",
+                "minecraft:regeneration",
+                "minecraft:resistance",
+                "minecraft:fire_resistance",
+                "minecraft:water_breathing",
+                "minecraft:invisibility",
+                "minecraft:night_vision",
+                "minecraft:health_boost",
+                "minecraft:absorption",
+                "minecraft:saturation",
+                "minecraft:luck",
+                "minecraft:slow_falling",
+                "minecraft:conduit_power",
+                "minecraft:dolphins_grace",
+                "minecraft:hero_of_the_village"
+        ],
+        "modifier": {
+            "operation": "multiply_base_multiplicative",
+            "value": 1
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/cleric_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "negative": {
+        "type": "origins:modify_status_effect_duration",
+        "status_effects": [
+                "minecraft:slowness",
+                "minecraft:mining_fatigue",
+                "minecraft:instant_damage",
+                "minecraft:nausea",
+                "minecraft:blindness",
+                "minecraft:hunger",
+                "minecraft:weakness",
+                "minecraft:poison",
+                "minecraft:wither",
+                "minecraft:levitation",
+                "minecraft:unluck",
+                "minecraft:darkness"
+        ],
+        "modifier": {
+            "operation": "multiply_base_multiplicative",
+            "value": -0.5
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/cleric_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    }
+}

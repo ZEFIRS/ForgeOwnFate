@@ -1,0 +1,28 @@
+{
+  "powers": [
+    "forgeownfate:race/villager/trade",
+    "forgeownfate:race/villager/hiredhelp",
+    "forgeownfate:race/villager/necrophobia",
+    "forgeownfate:race/villager/bedtime",
+
+    "forgeownfate:race/villager/trades/armorer",
+    "forgeownfate:race/villager/trades/butcher",
+    "forgeownfate:race/villager/trades/cartographer",
+    "forgeownfate:race/villager/trades/cleric",
+    "forgeownfate:race/villager/trades/farmer",
+    "forgeownfate:race/villager/trades/fisher",
+    "forgeownfate:race/villager/trades/fletcher",
+    "forgeownfate:race/villager/trades/leatherworker",
+    "forgeownfate:race/villager/trades/librarian",
+    "forgeownfate:race/villager/trades/mason",
+    "forgeownfate:race/villager/trades/shepherd",
+    "forgeownfate:race/villager/trades/toolsmith",
+    "forgeownfate:race/villager/trades/weaponsmith"
+  ],
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "unchoosable": false,
+  "order": 2,
+  "impact": 0
+}

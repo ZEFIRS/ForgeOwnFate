@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "legendarysurvivaloverhaul:heat_resistance",
+    "operation": "addition",
+    "value": 15,
+    "name": "ForgeOwnFate piglin heat_resistance"
+  }
+}

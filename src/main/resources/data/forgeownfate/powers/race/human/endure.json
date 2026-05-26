@@ -1,0 +1,95 @@
+{
+  "type": "origins:multiple",
+
+  "prevent_death": {
+    "type": "origins:prevent_death",
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/endure_cooldown",
+          "comparison": "<=",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/resolve",
+          "comparison": ">=",
+          "compare_to": 1
+        }
+      ]
+    }
+  },
+
+  "on_save": {
+    "type": "origins:action_when_damage_taken",
+    "damage_condition": {
+      "type": "origins:amount",
+      "comparison": ">",
+      "compare_to": 0.0
+    },
+    "entity_action": {
+      "type": "origins:if_else",
+      "condition": {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:health",
+            "comparison": "<=",
+            "compare_to": 1.0
+          },
+          {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/human/endure_cooldown",
+            "comparison": "<=",
+            "compare_to": 0
+          },
+          {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/human/resolve",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        ]
+      },
+      "if_action": {
+        "type": "origins:and",
+        "actions": [
+          {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/human/resolve",
+            "change": -1
+          },
+          {
+            "type": "origins:trigger_cooldown",
+            "power": "forgeownfate:race/human/endure_cooldown"
+          },
+          {
+            "type": "origins:heal",
+            "amount": 1
+          },
+          {
+            "type": "origins:execute_command",
+            "command": "effect give @s minecraft:resistance 1 255 true"
+          },
+          {
+            "type": "origins:add_velocity",
+            "space": "local",
+            "y": 0.3,
+            "z": -4.0
+          },
+          {
+            "type": "origins:play_sound",
+            "sound": "minecraft:block.bell.use",
+            "volume": 1.5
+          },
+          {
+            "type": "origins:execute_command",
+            "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/human/endure.activated\",\"color\":\"gold\"}"
+          }
+        ]
+      }
+    }
+  }
+}

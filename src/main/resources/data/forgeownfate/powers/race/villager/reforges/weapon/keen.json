@@ -1,0 +1,18 @@
+{
+    "type": "origins:target_action_on_hit",
+    "entity_action": {
+        "type": "origins:chance",
+        "action": {
+            "type": "origins:damage",
+            "amount": 8,
+            "damage_type": "minecraft:generic"
+        },
+        "chance": 0.2
+    },
+    "cooldown": 20,
+    "damage_condition": {
+        "type": "origins:amount",
+        "comparison": ">=",
+        "compare_to": 6
+    }
+}

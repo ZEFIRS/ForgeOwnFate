@@ -1,0 +1,32 @@
+[
+    {
+        "function": "apoli:add_power",
+        "power":"forgeownfate:race/villager/reforges/weapon/physic",
+        "slot": "mainhand",
+        "hidden": true
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "Physic:",
+            "color": "blue",
+            "bold": true
+          }
+        ],
+        "mode": "append"
+    },
+    {
+        "function": "minecraft:set_lore",
+        "entity": "this",
+        "lore": [
+          {
+            "text": "+2 magic damage, +insult, misses cause physic damage to owner.",
+            "color": "blue",
+            "italic": true
+          }
+        ],
+        "mode": "append"
+    }
+]

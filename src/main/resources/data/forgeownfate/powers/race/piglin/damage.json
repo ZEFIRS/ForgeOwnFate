@@ -1,0 +1,27 @@
+{
+  "type": "origins:multiple",
+  "base_damage_bonus": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:melee_dmg",
+      "operation": "addition",
+      "value": 0.15,
+      "name": "ForgeOwnFate piglin damage base"
+    }
+  },
+  "nether_damage_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "arrogantskills:melee_dmg",
+        "operation": "addition",
+        "value": 0.15,
+        "id": "forgeownfate:piglin_nether_damage_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:dimension",
+      "dimension": "minecraft:the_nether"
+    }
+  }
+}

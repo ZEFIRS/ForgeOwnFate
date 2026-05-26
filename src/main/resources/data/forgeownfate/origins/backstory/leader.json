@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "forgeownfate:backstory/leader_core"
+  ],
+  "icon": {
+    "item": "minecraft:golden_helmet"
+  },
+  "unchoosable": false,
+  "order": 0,
+  "impact": 0
+}

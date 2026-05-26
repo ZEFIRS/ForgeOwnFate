@@ -1,0 +1,79 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_03.png",
+            "bar_index": 1,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/cartographer_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/cartographer_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "hunger":   {
+        "type": "origins:modify_exhaustion",
+        "modifier": {
+            "id": "forgeownfate:no_exhaustion",
+            "operation": "multiply_total",
+            "value": -1
+        },
+        "condition":    {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/cartographer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "fast": {
+        "type": "origins:conditioned_attribute",
+        "modifiers": [
+        {
+            "attribute": "minecraft:generic.movement_speed",
+            "operation": "multiply_base",
+            "value": 1,
+            "id": "forgeownfate:speed"
+        }
+        ],
+        "condition":    {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/cartographer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+	},
+    "air_fast": {
+        "type": "origins:modify_air_speed",
+        "modifier": {
+            "operation": "multiply_total",
+            "value": 1
+        },
+        "condition":    {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/cartographer_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    }
+}

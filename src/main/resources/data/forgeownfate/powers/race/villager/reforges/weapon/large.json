@@ -1,0 +1,31 @@
+{
+    "type": "origins:multiple",
+    "long": {
+        "type": "origins:attribute",
+        "modifiers": [
+            {
+                "attribute": "reach-entity-attributes:attack_range",
+                "operation": "addition",
+                "value": 1,
+                "id": "forgeownfate:incressed_attack_range"
+            }
+        ]
+    },
+    "knockback": {
+        "type": "apugli:modify_enchantment_level",
+        "enchantment": "minecraft:knockback",
+        "modifier": {
+            "operation": "addition",
+            "value": 1
+        }
+    },
+    "shield": {
+        "type": "origins:prevent_item_use",
+       "item_condition": {
+           "type": "origins:ingredient",
+           "ingredient": {
+               "item": "shield"
+           }
+       }
+   }
+}

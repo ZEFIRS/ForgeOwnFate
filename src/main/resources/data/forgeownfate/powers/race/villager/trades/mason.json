@@ -1,0 +1,76 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+            "bar_index": 13,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/mason_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/mason_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "reach": {
+        "type": "origins:conditioned_attribute",
+        "modifiers": [
+            {
+                "attribute": "reach-entity-attributes:reach",
+                "operation": "addition",
+                "value": 2,
+                "id": "forgeownfate:increased_block_range"
+            }
+        ],
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/mason_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+                }
+            ]
+        }
+    },
+    "speed": {
+        "type": "origins:modify_break_speed",
+		"modifier": {
+			"id": "forgeownfate:more_break_speed",
+			"operation": "multiply_base_multiplicative",
+			"value": 0.25
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+					"type": "origins:resource",
+					"resource": "forgeownfate:race/villager/trades/mason_resource",
+					"compare_to": 1,
+					"comparison": "=="
+				}
+			]
+		}
+    }
+}

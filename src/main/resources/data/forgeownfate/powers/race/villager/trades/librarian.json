@@ -1,0 +1,350 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_03.png",
+            "bar_index": 22,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/librarian_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/librarian_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+	"wake_up": {
+		"type": "origins:action_on_wake_up",
+		"entity_action": {
+			"type": "origins:and",
+			"actions": [
+				{
+					"type": "origins:equipped_item_action",
+					"equipment_slot": "mainhand",
+					"action": {
+						"type": "origins:consume",
+						"amount": 1
+					}
+				},
+				{
+					"type": "origins:choice",
+					"actions": [
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:fortune\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:aqua_affinity\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:blast_protection\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:channeling\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:vanishing_curse\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:depth_strider\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:feather_falling\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:fire_protection\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:impaling\", lvl: 5s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:knockback\", lvl: 2s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:loyalty\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:lure\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:multishot\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:power\", lvl: 5s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:protection\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:quick_charge\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:riptide\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:silk_touch\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:soul_speed\", lvl: 3s}]}"}
+							},
+							"weight": 8
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:swift_sneak\", lvl: 3s}]}"}
+							},
+							"weight": 5
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:unbreaking\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:bane_of_arthropods\", lvl: 5s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:binding_curse\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:efficiency\", lvl: 5s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:fire_aspect\", lvl: 2s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:flame\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:frost_walker\", lvl: 2s}]}"}
+							},
+							"weight": 9
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:infinity\", lvl: 1s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:looting\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:luck_of_the_sea\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:mending\", lvl: 1s}]}"}
+							},
+							"weight": 9
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:piercing\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:projectile_protection\", lvl: 4s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:punch\", lvl: 2s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:respiration\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:sharpness\", lvl: 5s}]}"}
+							},
+							"weight": 8
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:smite\", lvl: 5s}]}"}
+							},
+							"weight": 5
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:sweeping_edge\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						},
+						{
+							"element": {
+								"type": "origins:give",
+								"stack": {"item": "minecraft:enchanted_book","count": 1,"tag": "{StoredEnchantments: [{id: \"minecraft:thorns\", lvl: 3s}]}"}
+							},
+							"weight": 10
+						}
+					]
+				}
+			]
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+					"type": "origins:resource",
+					"resource": "forgeownfate:race/villager/trades/librarian_resource",
+					"compare_to": 1,
+					"comparison": "=="
+				},
+				{
+					"type": "origins:equipped_item",
+					"equipment_slot": "mainhand",
+					"item_condition": {
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:book"
+						}
+					}
+				}
+			]
+		}
+	}
+}

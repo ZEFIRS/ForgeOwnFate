@@ -1,0 +1,68 @@
+{
+  "type": "origins:active_self",
+  "cooldown": 1,
+  "hud_render": {
+    "should_render": false
+  },
+  "key": {
+    "key": "key.origins.secondary_active"
+  },
+  "entity_action": {
+    "type": "origins:if_else",
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/v2/active2_cooldown",
+          "comparison": "<=",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/v2/resolve",
+          "comparison": ">=",
+          "compare_to": 2
+        }
+      ]
+    },
+    "if_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:change_resource",
+          "resource": "forgeownfate:race/human/v2/resolve",
+          "change": -2
+        },
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "forgeownfate:race/human/v2/active2_cooldown"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "be add 200 @s"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "mana add @s 200"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "cursedfate Addon AddCursedEnergy @s 200"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "cursedfate ResetCooldown @s"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "forgefate ironspells_cd_reset @s"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/human/v2/active2.activated\",\"color\":\"gold\"}"
+        }
+      ]
+    }
+  }
+}

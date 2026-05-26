@@ -1,0 +1,38 @@
+{
+  "type": "origins:active_self",
+  "cooldown": 1,
+  "hud_render": {
+    "should_render": false
+  },
+  "key": {
+    "key": "key.origins.primary_active"
+  },
+  "entity_action": {
+    "type": "origins:if_else",
+    "condition": {
+      "type": "origins:resource",
+      "resource": "forgeownfate:race/piglin/screech_cooldown",
+      "comparison": "<=",
+      "compare_to": 0
+    },
+    "if_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:change_resource",
+          "resource": "forgeownfate:race/piglin/screech_resource",
+          "change": 400,
+          "operation": "set"
+        },
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "forgeownfate:race/piglin/screech_cooldown"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/piglin/screech.activated\",\"color\":\"gold\"}"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "powers": [
+    "forgeownfate:race/illager/stats",
+    "forgeownfate:race/illager/agressive",
+    "forgeownfate:race/illager/hard",
+    "forgeownfate:race/illager/team",
+    "forgeownfate:race/illager/villager_emeralds",
+    "forgeownfate:race/illager/totem_master",
+    "forgeownfate:race/illager/fear",
+    "forgeownfate:race/illager/villager_hate",
+    "forgeownfate:race/illager/active1",
+    "forgeownfate:race/illager/active2",
+    "forgeownfate:race/illager/group"
+  ],
+  "icon": {
+    "item": "minecraft:iron_axe"
+  },
+  "unchoosable": false,
+  "order": 3,
+  "impact": 2
+}

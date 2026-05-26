@@ -1,0 +1,5 @@
+{
+  "type": "origins:cooldown",
+  "cooldown": 60,
+  "hidden": true
+}

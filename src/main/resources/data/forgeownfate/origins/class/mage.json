@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "forgeownfate:class/mage_core"
+  ],
+  "icon": {
+    "item": "minecraft:blaze_rod"
+  },
+  "unchoosable": false,
+  "order": 0,
+  "impact": 0
+}

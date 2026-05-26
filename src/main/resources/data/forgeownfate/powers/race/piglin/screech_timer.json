@@ -1,0 +1,16 @@
+{
+  "type": "origins:action_over_time",
+  "hidden": true,
+  "interval": 1,
+  "entity_action": {
+    "type": "origins:change_resource",
+    "resource": "forgeownfate:race/piglin/screech_resource",
+    "change": -1
+  },
+  "condition": {
+    "type": "origins:resource",
+    "resource": "forgeownfate:race/piglin/screech_resource",
+    "comparison": ">",
+    "compare_to": 0
+  }
+}

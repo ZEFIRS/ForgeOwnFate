@@ -1,0 +1,101 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+            "bar_index": 2,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/fletcher_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/fletcher_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "arrow_dam": {
+        "type": "origins:modify_projectile_damage",
+        "damage_condition": { 
+            "type": "origins:projectile",
+            "projectile_condition": {
+                "type": "origins:in_tag",
+                "tag": "minecraft:arrows"
+            }
+        },
+        "modifier": {
+            "operation": "addition",
+            "value": 4.0
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fletcher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "table_gui": {
+        "type": "origins:action_on_block_use",
+        "entity_action": {
+            "type": "origins:crafting_table"
+        },
+        "block_condition": {
+            "type": "origins:block",
+            "block": "minecraft:fletching_table"
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fletcher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "arrow_craft": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:arrow",
+        "result": {
+            "item": "minecraft:arrow",
+            "amount": 16
+        },
+        "condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/fletcher_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+                },
+                {
+                    "type": "origins:block_in_radius",
+                    "block_condition": {
+                        "type": "origins:block",
+                        "block": "minecraft:fletching_table"
+                    },
+                    "radius": 5,
+                    "shape": "cube",
+                    "comparison": ">=",
+                    "compare_to": 1
+                }
+            ]
+        }
+    }
+}

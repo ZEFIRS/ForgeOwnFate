@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "arrogantskills:melee_dmg",
+    "operation": "addition",
+    "value": 0.15,
+    "name": "ForgeOwnFate illager agressive"
+  }
+}

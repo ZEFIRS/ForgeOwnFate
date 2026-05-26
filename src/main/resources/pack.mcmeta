@@ -1,0 +1,15 @@
+{
+  "pack": {
+    "description": {
+      "text": "Origins addon resources"
+    },
+    "name": "Forge Own Fate",
+    "id": "forgeownfate",
+    "version": "1.20.1",
+    "pack_format": 15,
+    "authors": [
+      "Bedrocks Master",
+      ""
+    ]
+  }
+}

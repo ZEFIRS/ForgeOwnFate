@@ -1,0 +1,15 @@
+{
+  "order": 1,
+  "origins": [
+    "forgeownfate:race/human",
+    "forgeownfate:race/villager",
+    "forgeownfate:race/illager",
+    "forgeownfate:race/piglin",
+
+    "forgeownfate:race/v2/human_v2",
+    "forgeownfate:race/v2/illager_v2"
+  ],
+  "allow_random": true,
+  "allow_random_unchoosable": false,
+  "replace": true
+}

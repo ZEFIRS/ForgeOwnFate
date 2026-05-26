@@ -1,0 +1,94 @@
+{
+  "type": "origins:multiple",
+  "virus_drain": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "forgeownfate:race/piglin/virus_res",
+      "change": -1
+    },
+    "condition": {
+      "type": "origins:dimension",
+      "dimension": "minecraft:the_nether",
+      "inverted": true
+    }
+  },
+  "low_virus_health_penalty": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_total",
+        "value": -0.5,
+        "id": "forgeownfate:piglin_virus_low_hp_penalty"
+      }
+    ],
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "comparison": "<",
+          "compare_to": 1800
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "comparison": ">",
+          "compare_to": 0
+        }
+      ]
+    }
+  },
+  "low_virus_slowness": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "effect give @s minecraft:slowness 3 1 true"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "comparison": "<",
+          "compare_to": 1800
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "comparison": ">",
+          "compare_to": 0
+        }
+      ]
+    }
+  },
+  "virus_death": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:damage",
+      "amount": 99999,
+      "damage_type": "minecraft:out_of_world"
+    },
+    "condition": {
+      "type": "origins:resource",
+      "resource": "forgeownfate:race/piglin/virus_res",
+      "comparison": "<=",
+      "compare_to": 0
+    }
+  },
+  "virus_respawn_reset": {
+    "type": "origins:action_on_callback",
+    "entity_action_respawned": {
+      "type": "origins:change_resource",
+      "resource": "forgeownfate:race/piglin/virus_res",
+      "change": 3600,
+      "operation": "set"
+    }
+  }
+}

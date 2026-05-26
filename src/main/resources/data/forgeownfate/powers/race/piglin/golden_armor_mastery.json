@@ -1,0 +1,202 @@
+{
+  "type": "origins:multiple",
+  "restrict_armor": {
+    "type": "origins:restrict_armor",
+    "head": {
+      "type": "origins:ingredient",
+      "ingredient": {
+        "tag": "forgeownfate:golden_armor"
+      },
+      "inverted": true
+    },
+    "chest": {
+      "type": "origins:ingredient",
+      "ingredient": {
+        "tag": "forgeownfate:golden_armor"
+      },
+      "inverted": true
+    },
+    "legs": {
+      "type": "origins:ingredient",
+      "ingredient": {
+        "tag": "forgeownfate:golden_armor"
+      },
+      "inverted": true
+    },
+    "feet": {
+      "type": "origins:ingredient",
+      "ingredient": {
+        "tag": "forgeownfate:golden_armor"
+      },
+      "inverted": true
+    }
+  },
+  "head_armor_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 2.0,
+        "id": "forgeownfate:piglin_golden_head_armor_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "head",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "chest_armor_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 2.0,
+        "id": "forgeownfate:piglin_golden_chest_armor_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "chest",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "legs_armor_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 2.0,
+        "id": "forgeownfate:piglin_golden_legs_armor_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "feet_armor_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 2.0,
+        "id": "forgeownfate:piglin_golden_feet_armor_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "head_knockback_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "operation": "addition",
+        "value": 0.1,
+        "id": "forgeownfate:piglin_golden_head_kb_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "head",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "chest_knockback_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "operation": "addition",
+        "value": 0.1,
+        "id": "forgeownfate:piglin_golden_chest_kb_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "chest",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "legs_knockback_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "operation": "addition",
+        "value": 0.1,
+        "id": "forgeownfate:piglin_golden_legs_kb_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "legs",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  },
+  "feet_knockback_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "operation": "addition",
+        "value": 0.1,
+        "id": "forgeownfate:piglin_golden_feet_kb_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:equipped_item",
+      "equipment_slot": "feet",
+      "item_condition": {
+        "type": "origins:ingredient",
+        "ingredient": {
+          "tag": "forgeownfate:golden_armor"
+        }
+      }
+    }
+  }
+}

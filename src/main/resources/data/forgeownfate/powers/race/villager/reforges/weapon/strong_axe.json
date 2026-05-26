@@ -1,0 +1,37 @@
+{
+    "type": "origins:action_on_hit",
+    "bientity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:target_action",
+                "action": {
+                    "type": "origins:apply_effect",
+                    "effect": {
+                        "effect": "minecraft:slowness",
+                        "amplifier": 2,
+                        "duration": 80
+                    }
+                }
+            },
+            {
+                "type": "origins:actor_action",
+                "action": {
+                    "type": "origins:modify_inventory",
+                    "slot": "weapon.mainhand",
+                    "item_action": {
+                        "type": "origins:damage",
+                        "amount": 10,
+                        "ignore_unbreaking": true
+                    }
+                }
+            }
+        ]
+    },
+    "cooldown": 200,
+    "damage_condition": {
+        "type": "origins:amount",
+        "comparison": ">=",
+        "compare_to": 6
+    }
+}

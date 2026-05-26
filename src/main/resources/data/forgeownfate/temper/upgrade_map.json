@@ -1,0 +1,8 @@
+{
+  "_comment": "Maps base race origins to their tempered (v2) counterparts. Read by TemperMapping at startup.",
+  "upgrades": {
+    "forgeownfate:human": "forgeownfate:human_v2",
+    "forgeownfate:forgeownfate": "forgeownfate:forgeownfate_v2",
+    "forgeownfate:illager": "forgeownfate:illager_v2"
+  }
+}

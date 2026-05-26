@@ -1,0 +1,83 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+            "bar_index": 18,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/butcher_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/butcher_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "skinner": {
+        "type": "apugli:modify_enchantment_level",
+        "enchantment": "minecraft:looting",
+        "modifier": {
+            "operation": "add_total_late",
+            "value": 1.5
+        },
+        "condition":    {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/butcher_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+                }
+            ]
+        }
+    },
+    "skilled": {
+        "type": "origins:action_on_hit",
+        "bientity_action": {
+            "type": "origins:damage",
+            "amount": 4,
+            "damage_type": "minecraft:cramming"
+        },
+        "bientity_condition":    {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:actor_condition",
+					"condition": {
+                        "type": "origins:resource",
+                        "resource": "forgeownfate:race/villager/trades/butcher_resource",
+                        "compare_to": 1,
+                        "comparison": "=="
+                    }
+                },
+                {
+                    "type": "origins:target_condition",
+					"condition": {
+                        "type": "origins:in_tag",
+                        "tag": "forgeownfate:animals"
+                    }
+                }
+            ]
+        }
+    }
+}

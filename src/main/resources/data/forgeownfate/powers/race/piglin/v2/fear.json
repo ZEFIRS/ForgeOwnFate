@@ -1,0 +1,24 @@
+{
+  "type": "origins:conditioned_attribute",
+  "modifiers": [
+    {
+      "attribute": "sanitydim:sanity_wane",
+      "operation": "addition",
+      "value": 2,
+      "id": "forgeownfate:piglin_fear_sanity_wane"
+    }
+  ],
+  "condition": {
+    "type": "origins:or",
+    "conditions": [
+      {
+        "type": "origins:biome",
+        "biome": "minecraft:warped_forest"
+      },
+      {
+        "type": "origins:dimension",
+        "dimension": "minecraft:the_end"
+      }
+    ]
+  }
+}

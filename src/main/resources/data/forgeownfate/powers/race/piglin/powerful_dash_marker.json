@@ -1,0 +1,10 @@
+{
+  "type": "forgeownfate:piglin_powerful_dash",
+  "hidden": true,
+  "condition": {
+    "type": "origins:resource",
+    "resource": "forgeownfate:race/piglin/powerful_dash_resource",
+    "comparison": ">",
+    "compare_to": 0
+  }
+}

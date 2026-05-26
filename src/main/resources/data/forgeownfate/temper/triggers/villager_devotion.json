@@ -1,0 +1,8 @@
+{
+  "_comment": "Placeholder trigger descriptor — defines when a forgeownfate qualifies for Tempering.",
+  "trigger_id": "forgeownfate:forgeownfate_devotion",
+  "base_race": "forgeownfate:forgeownfate",
+  "target_race": "forgeownfate:forgeownfate_v2",
+  "conditions": [],
+  "enabled": false
+}

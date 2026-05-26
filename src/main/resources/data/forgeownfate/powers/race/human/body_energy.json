@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "bodyenergy:max_body_energy",
+    "operation": "multiply_total",
+    "value": 0.1,
+    "name": "ForgeOwnFate Human Body Energy"
+  }
+}

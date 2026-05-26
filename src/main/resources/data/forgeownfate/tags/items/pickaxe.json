@@ -1,0 +1,10 @@
+{
+    "replace": false,
+    "values": [
+      "wooden_pickaxe",
+      "stone_pickaxe",
+      "golden_pickaxe",
+      "iron_pickaxe",
+      "diamond_pickaxe"
+    ]
+  }

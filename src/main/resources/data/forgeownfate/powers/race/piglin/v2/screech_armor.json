@@ -1,0 +1,47 @@
+{
+  "type": "origins:multiple",
+  "hidden": true,
+  "armor_boost": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 20,
+        "id": "forgeownfate:piglin_screech_armor"
+      }
+    ],
+    "condition": {
+      "type": "origins:resource",
+      "resource": "forgeownfate:race/piglin/screech_resource",
+      "comparison": ">",
+      "compare_to": 0
+    }
+  },
+  "nether_armor_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "operation": "addition",
+        "value": 20,
+        "id": "forgeownfate:piglin_screech_armor_nether"
+      }
+    ],
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/screech_resource",
+          "comparison": ">",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:dimension",
+          "dimension": "minecraft:the_nether"
+        }
+      ]
+    }
+  }
+}

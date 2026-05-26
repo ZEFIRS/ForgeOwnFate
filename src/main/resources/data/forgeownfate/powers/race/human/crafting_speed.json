@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "patience:crafting_speed",
+    "operation": "multiply_total",
+    "value": 0.1,
+    "name": "ForgeOwnFate Human Crafting Speed"
+  }
+}

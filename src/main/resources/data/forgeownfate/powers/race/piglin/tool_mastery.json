@@ -1,0 +1,239 @@
+{
+  "type": "origins:multiple",
+  "crit_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "attributeslib:crit_chance",
+        "operation": "addition",
+        "value": 0.2,
+        "id": "forgeownfate:piglin_tool_crit_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        },
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "apply_fortune_mainhand": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        },
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": {
+            "type": "origins:enchantment",
+            "enchantment": "minecraft:fortune",
+            "comparison": "<",
+            "compare_to": 1
+          }
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "mainhand",
+          "action": {
+            "type": "origins:modify",
+            "modifier": "forgeownfate:piglin_add_fortune_one"
+          }
+        },
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "mainhand",
+          "action": {
+            "type": "origins:merge_nbt",
+            "nbt": "{forgeownfate_temp_enchants:{fortune:1b}}"
+          }
+        }
+      ]
+    }
+  },
+  "apply_looting_mainhand": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        },
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": {
+            "type": "origins:enchantment",
+            "enchantment": "minecraft:looting",
+            "comparison": "<",
+            "compare_to": 1
+          }
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "mainhand",
+          "action": {
+            "type": "origins:modify",
+            "modifier": "forgeownfate:piglin_add_looting_one"
+          }
+        },
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "mainhand",
+          "action": {
+            "type": "origins:merge_nbt",
+            "nbt": "{forgeownfate_temp_enchants:{looting:1b}}"
+          }
+        }
+      ]
+    }
+  },
+  "apply_fortune_offhand": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        },
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "origins:enchantment",
+            "enchantment": "minecraft:fortune",
+            "comparison": "<",
+            "compare_to": 1
+          }
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "offhand",
+          "action": {
+            "type": "origins:modify",
+            "modifier": "forgeownfate:piglin_add_fortune_one"
+          }
+        },
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "offhand",
+          "action": {
+            "type": "origins:merge_nbt",
+            "nbt": "{forgeownfate_temp_enchants:{fortune:1b}}"
+          }
+        }
+      ]
+    }
+  },
+  "apply_looting_offhand": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+              "tag": "forgeownfate:piglin_tools"
+            }
+          }
+        },
+        {
+          "type": "origins:equipped_item",
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "origins:enchantment",
+            "enchantment": "minecraft:looting",
+            "comparison": "<",
+            "compare_to": 1
+          }
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "offhand",
+          "action": {
+            "type": "origins:modify",
+            "modifier": "forgeownfate:piglin_add_looting_one"
+          }
+        },
+        {
+          "type": "origins:equipped_item_action",
+          "equipment_slot": "offhand",
+          "action": {
+            "type": "origins:merge_nbt",
+            "nbt": "{forgeownfate_temp_enchants:{looting:1b}}"
+          }
+        }
+      ]
+    }
+  }
+}

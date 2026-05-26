@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "attributeslib:experience_gained",
+    "operation": "addition",
+    "value": 0.15,
+    "name": "ForgeOwnFate Human Experience"
+  }
+}

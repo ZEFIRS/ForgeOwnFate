@@ -1,0 +1,24 @@
+{
+  "powers": [
+    "forgeownfate:race/human/stats",
+    "forgeownfate:race/human/body_energy",
+    "forgeownfate:race/human/dodge",
+    "forgeownfate:race/human/experience",
+    "forgeownfate:race/human/extra_slots",
+    "forgeownfate:race/human/crafting_speed",
+    "forgeownfate:race/human/resolve",
+    "forgeownfate:race/human/resolve_regen",
+    "forgeownfate:race/human/endure",
+    "forgeownfate:race/human/endure_cooldown",
+    "forgeownfate:race/human/active1",
+    "forgeownfate:race/human/active1_cooldown",
+    "forgeownfate:race/human/active2",
+    "forgeownfate:race/human/active2_cooldown"
+  ],
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "unchoosable": false,
+  "order": 1,
+  "impact": 1
+}

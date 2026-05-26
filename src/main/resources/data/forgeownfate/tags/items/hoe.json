@@ -1,0 +1,10 @@
+{
+    "replace": false,
+    "values": [
+      "wooden_hoe",
+      "stone_hoe",
+      "golden_hoe",
+      "iron_hoe",
+      "diamond_hoe"
+    ]
+  }

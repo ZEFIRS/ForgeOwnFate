@@ -1,0 +1,49 @@
+{
+  "type": "origins:active_self",
+  "cooldown": 1,
+  "hud_render": {
+    "should_render": false
+  },
+  "key": {
+    "key": "key.origins.secondary_active"
+  },
+  "entity_action": {
+    "type": "origins:if_else",
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/powerful_dash_resource",
+          "comparison": "<=",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/piglin/powerful_dash_cooldown",
+          "comparison": "<=",
+          "compare_to": 0
+        }
+      ]
+    },
+    "if_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:change_resource",
+          "resource": "forgeownfate:race/piglin/powerful_dash_resource",
+          "change": 100,
+          "operation": "set"
+        },
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "forgeownfate:race/piglin/powerful_dash_cooldown"
+        },
+        {
+          "type": "origins:execute_command",
+          "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/piglin/powerful_dash.activated\",\"color\":\"gold\"}"
+        }
+      ]
+    }
+  }
+}

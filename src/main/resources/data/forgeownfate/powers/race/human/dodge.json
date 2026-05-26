@@ -1,0 +1,9 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "arrogantskills:max_dodge",
+    "operation": "addition",
+    "value": 1.0,
+    "name": "ForgeOwnFate Human Dodge"
+  }
+}

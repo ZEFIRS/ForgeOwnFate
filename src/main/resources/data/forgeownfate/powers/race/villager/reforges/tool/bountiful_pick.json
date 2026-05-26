@@ -1,0 +1,19 @@
+{
+    "type": "origins:multiple",
+    "slow": {
+        "type": "origins:modify_break_speed",
+        "modifier": {
+            "id": "forgeownfate:slow_breaking_speed",
+            "operation": "multiply_base",
+            "value": -0.5
+        }
+    },
+    "fortune": {
+        "type": "apugli:modify_enchantment_level",
+        "enchantment": "minecraft:fortune",
+        "modifier": {
+            "operation": "addition",
+            "value": 1.25
+        }
+    }
+}

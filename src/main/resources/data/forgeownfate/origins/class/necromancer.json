@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "forgeownfate:class/necromancer_core"
+  ],
+  "icon": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "unchoosable": false,
+  "order": 2,
+  "impact": 0
+}

@@ -1,0 +1,506 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 6,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "white_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:white_banner",
+        "result": {
+            "item": "minecraft:white_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "orange_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:orange_banner",
+        "result": {
+            "item": "minecraft:orange_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "magenta_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:magenta_banner",
+        "result": {
+            "item": "minecraft:magenta_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "light_blue_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:light_blue_banner",
+        "result": {
+            "item": "minecraft:light_blue_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "yellow_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:yellow_banner",
+        "result": {
+            "item": "minecraft:yellow_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "lime_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:lime_banner",
+        "result": {
+            "item": "minecraft:lime_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "pink_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:pink_banner",
+        "result": {
+            "item": "minecraft:pink_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "gray_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:gray_banner",
+        "result": {
+            "item": "minecraft:gray_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "light_gray_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:light_gray_banner",
+        "result": {
+            "item": "minecraft:light_gray_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "cyan_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:cyan_banner",
+        "result": {
+            "item": "minecraft:cyan_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "purple_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:purple_banner",
+        "result": {
+            "item": "minecraft:purple_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "blue_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:blue_banner",
+        "result": {
+            "item": "minecraft:blue_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "brown_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:brown_banner",
+        "result": {
+            "item": "minecraft:brown_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "green_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:green_banner",
+        "result": {
+            "item": "minecraft:green_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "red_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:red_banner",
+        "result": {
+            "item": "minecraft:red_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "black_banner": {
+        "type": "origins:modify_crafting",
+        "recipe": "minecraft:black_banner",
+        "result": {
+            "item": "minecraft:black_banner",
+            "amount": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "wool": {
+        "type": "origins:action_on_entity_use",
+        "bientity_action": {
+            "type": "origins:if_else_list",
+            "actions": [
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:orange_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:1b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:magenta_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:2b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:light_blue_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:3b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:yellow_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:4b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:lime_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:5b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:pink_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:6b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:gray_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:7b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:light_gray_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:8b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:cyan_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:9b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:purple_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:10b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:blue_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:11b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:brown_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:12b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:green_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:13b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:red_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:14b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:black_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:15b}"}
+                    }
+                },
+                {
+                    "action": {
+                        "type": "origins:target_action",
+                        "action": {
+                            "type": "origins:execute_command",
+                            "command": "summon minecraft:item ~ ~ ~ {Item:{id:white_wool,Count:2}}"
+                        }
+                    },
+                    "condition": {
+                        "type": "origins:target_condition",
+                        "condition": {"type": "origins:nbt","nbt": "{Color:0b}"}
+                    }
+                }
+            ]
+        },
+        "bientity_condition": {
+            "type": "origins:target_condition",
+            "condition": {
+                "type": "origins:and",
+                "conditions": [
+                    {
+                        "type": "origins:entity_type",
+                        "entity_type": "minecraft:sheep"
+                    },
+                    {
+                        "type": "origins:nbt",
+                        "nbt": "{Sheared:0b}"
+                    }
+                ]
+            }
+        },
+        "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+                "item": "minecraft:shears"
+            }
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/shepherd_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        },
+        "hands": [
+            "main_hand"
+        ]
+    }
+}

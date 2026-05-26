@@ -1,0 +1,27 @@
+{
+  "type": "origins:multiple",
+  "extra_dam": {
+    "type": "origins:modify_damage_dealt",
+    "target_condition": {
+        "type": "origins:in_tag",
+        "tag": "minecraft:undead"
+    },
+    "modifier": {
+        "id": "forgeownfate:smite_damage",
+        "operation": "addition",
+        "value": 6.0
+    }
+  },
+  "less_dam": {
+    "type": "origins:modify_damage_dealt",
+    "target_condition": {
+        "type": "origins:in_tag",
+        "tag": "forgeownfate:animals"
+    },
+    "modifier": {
+        "id": "forgeownfate:animal_damage",
+        "operation": "addition",
+        "value": -4.0
+    }
+  }
+}

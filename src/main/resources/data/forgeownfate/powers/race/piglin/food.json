@@ -1,0 +1,41 @@
+{
+  "type": "origins:multiple",
+  "red_mushroom": {
+    "type": "forgeownfate:item_edible",
+    "item": "minecraft:red_mushroom",
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:feed",
+          "food": 1,
+          "saturation": 0.1
+        },
+        {
+          "type": "origins:change_resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "change": 120
+        }
+      ]
+    }
+  },
+  "nether_wart":{
+    "type": "forgeownfate:item_edible",
+    "item": "minecraft:nether_wart",
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:feed",
+          "food": 2,
+          "saturation": 0.2
+        },
+        {
+          "type": "origins:change_resource",
+          "resource": "forgeownfate:race/piglin/virus_res",
+          "change": 180
+        }
+      ]
+    }
+  }
+}

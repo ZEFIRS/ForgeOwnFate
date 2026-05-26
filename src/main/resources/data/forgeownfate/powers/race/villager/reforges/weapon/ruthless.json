@@ -1,0 +1,19 @@
+{
+    "type": "origins:multiple",
+    "strong": {
+      "type": "origins:modify_attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "modifier": {
+          "operation": "addition",
+          "value": 2
+      }
+    },
+    "slow": {
+      "type": "origins:modify_attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "modifier": {
+          "operation": "addition",
+          "value": -0.25
+      }
+    }
+}

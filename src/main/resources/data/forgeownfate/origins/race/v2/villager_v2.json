@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "forgeownfate:race/forgeownfate_core",
+    "forgeownfate:race/forgeownfate_v2_core"
+  ],
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "unchoosable": true,
+  "order": 11,
+  "impact": 0
+}

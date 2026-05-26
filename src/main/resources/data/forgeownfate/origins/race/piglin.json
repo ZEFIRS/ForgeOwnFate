@@ -1,0 +1,33 @@
+{
+  "powers": [
+    "forgeownfate:race/piglin/stats",
+    "forgeownfate:race/piglin/heat_resist",
+    "forgeownfate:race/piglin/damage",
+    "forgeownfate:race/piglin/team",
+    "forgeownfate:race/piglin/gold_ore_bonus",
+    "forgeownfate:race/piglin/golden_armor_mastery",
+    "forgeownfate:race/piglin/tool_mastery",
+    "forgeownfate:race/piglin/virus",
+    "forgeownfate:race/piglin/virus_res",
+    "forgeownfate:race/piglin/food",
+    "forgeownfate:race/piglin/fear",
+    "forgeownfate:race/piglin/screech",
+    "forgeownfate:race/piglin/screech_resource",
+    "forgeownfate:race/piglin/screech_cooldown",
+    "forgeownfate:race/piglin/screech_timer",
+    "forgeownfate:race/piglin/screech_on_kill",
+    "forgeownfate:race/piglin/screech_armor",
+    "forgeownfate:race/piglin/screech_marker",
+    "forgeownfate:race/piglin/powerful_dash",
+    "forgeownfate:race/piglin/powerful_dash_cooldown",
+    "forgeownfate:race/piglin/powerful_dash_resource",
+    "forgeownfate:race/piglin/powerful_dash_timer",
+    "forgeownfate:race/piglin/powerful_dash_marker"
+  ],
+  "icon": {
+    "item": "minecraft:golden_sword"
+  },
+  "unchoosable": false,
+  "order": 4,
+  "impact": 2
+}

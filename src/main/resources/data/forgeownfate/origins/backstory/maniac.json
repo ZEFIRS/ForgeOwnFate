@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "forgeownfate:backstory/maniac_core"
+  ],
+  "icon": {
+    "item": "minecraft:tnt"
+  },
+  "unchoosable": false,
+  "order": 2,
+  "impact": 0
+}

@@ -1,0 +1,10 @@
+{
+  "acme_human": {
+    "sounds": [
+      {
+        "name": "forgeownfate:acme/human",
+        "stream": true
+      }
+    ]
+  }
+}

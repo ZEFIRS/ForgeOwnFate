@@ -1,0 +1,102 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+            "bar_index": 6,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/fisher_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/fisher_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "food": {
+        "type": "origins:modify_food",
+        "item_condition": {
+            "type": "origins:ingredient",
+            "ingredient": {
+                "tag": "forgeownfate:fish"
+            }
+        },
+        "food_modifier": {
+            "id": "forgeownfate:increased_food_points",
+            "operation": "addition",
+            "value": 2.0
+        },
+        "saturation_modifier": {
+            "id": "forgeownfate:increased_saturation_points",
+            "operation": "addition",
+            "value": 1
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fisher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "fast_fishing" : {
+        "type": "apugli:modify_enchantment_level",
+        "enchantment": "minecraft:lure",
+        "modifier": {
+            "operation": "set_total",
+            "value": 5
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fisher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "lucky_fishing" : {
+        "type": "apugli:modify_enchantment_level",
+        "enchantment": "minecraft:luck_of_the_sea",
+        "modifier": {
+            "operation": "addition",
+            "value": 2
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fisher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    },
+    "swim": {
+        "type": "origins:modify_swim_speed",
+        "modifier": {
+            "id": "forgeownfate:swimmer",
+            "operation": "addition",
+            "value": 0.025
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/fisher_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+    }
+}

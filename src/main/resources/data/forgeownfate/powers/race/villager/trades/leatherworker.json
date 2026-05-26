@@ -1,0 +1,186 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 2,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+    "cow": {
+        "type": "origins:self_action_on_kill",
+        "entity_action": {
+            "type": "origins:execute_command",
+            "command": "summon minecraft:item ~ ~ ~ {Item:{id:\"minecraft:leather\",Count:1}}"
+        },
+        "cooldown": 0,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        },
+        "target_condition": {
+            "type": "origins:or",
+            "conditions": [
+                {
+                    "type": "origins:entity_type",
+                    "entity_type": "minecraft:cow"
+                },
+                {
+                    "type": "origins:entity_type",
+                    "entity_type": "minecraft:mooshroom"
+                },
+                {
+                    "type": "origins:entity_type",
+                    "entity_type": "minecraft:hoglin"
+                }
+            ]
+        }
+    },
+    "leather_helmet2": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"attribute": "minecraft:generic.armor",
+			"operation": "addition",
+			"value": 2,
+			"id": "forgeownfate:increase_helmet"
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+				},
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "head",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_helmet"
+                        }
+                    }
+                }
+			]
+		}
+	},
+    "leather_chestplate2": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"attribute": "minecraft:generic.armor",
+			"operation": "addition",
+			"value": 2,
+			"id": "forgeownfate:increase_chestplate"
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+				},
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "chest",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_chestplate"
+                        }
+                    }
+                }
+			]
+		}
+	},
+    "leather_leggings2": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"attribute": "minecraft:generic.armor",
+			"operation": "addition",
+			"value": 2,
+			"id": "forgeownfate:increase_leggings"
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+				},
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "legs",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_leggings"
+                        }
+                    }
+                }
+			]
+		}
+	},
+    "leather_boots2": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"attribute": "minecraft:generic.armor",
+			"operation": "addition",
+			"value": 2,
+			"id": "forgeownfate:increase_boots"
+		},
+		"condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+                    "type": "origins:resource",
+                    "resource": "forgeownfate:race/villager/trades/leatherworker_resource",
+                    "compare_to": 1,
+                    "comparison": "=="
+				},
+                {
+                    "type": "origins:equipped_item",
+                    "equipment_slot": "feet",
+                    "item_condition": {
+                        "type": "origins:ingredient",
+                        "ingredient": {
+                            "item": "minecraft:leather_boots"
+                        }
+                    }
+                }
+			]
+		}
+	}
+}

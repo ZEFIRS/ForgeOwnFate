@@ -1,0 +1,92 @@
+{
+  "type": "origins:active_self",
+  "cooldown": 1,
+  "hud_render": {
+    "should_render": false
+  },
+  "key": {
+    "key": "key.origins.primary_active"
+  },
+  "entity_action": {
+    "type": "origins:if_else",
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/active1_cooldown",
+          "comparison": "<=",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:resource",
+          "resource": "forgeownfate:race/human/resolve",
+          "comparison": ">=",
+          "compare_to": 1
+        }
+      ]
+    },
+    "if_action": {
+        "type": "origins:if_else",
+        "condition": {
+          "type": "origins:sneaking"
+        },
+        "if_action": {
+          "type": "origins:and",
+          "actions": [
+            {
+              "type": "origins:change_resource",
+              "resource": "forgeownfate:race/human/resolve",
+              "change": -1
+            },
+            {
+              "type": "origins:trigger_cooldown",
+              "power": "forgeownfate:race/human/active1_cooldown"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "effect give @s minecraft:resistance 5 5 true"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "effect give @s minecraft:slowness 5 2 true"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/human/active1.activated\",\"color\":\"gold\"}"
+            }
+          ]
+        },
+        "else_action": {
+          "type": "origins:and",
+          "actions": [
+            {
+              "type": "origins:change_resource",
+              "resource": "forgeownfate:race/human/resolve",
+              "change": -1
+            },
+            {
+              "type": "origins:trigger_cooldown",
+              "power": "forgeownfate:race/human/active1_cooldown"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "effect give @s minecraft:speed 30 2 true"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "effect give @s bodyenergy:endurance 30 2 true"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "effect give @s parcool:inexhaustible 30 0 true"
+            },
+            {
+              "type": "origins:execute_command",
+              "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/human/active1.activated\",\"color\":\"gold\"}"
+            }
+          ]
+        }
+    }
+  }
+}

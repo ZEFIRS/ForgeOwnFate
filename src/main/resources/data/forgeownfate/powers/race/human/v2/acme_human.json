@@ -1,0 +1,25 @@
+{
+  "type": "origins:active_self",
+  "cooldown": 80,
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "forgeownfate:textures/gui/fof_bar.png",
+    "bar_index": 0
+  },
+  "key": {
+    "key": "key.origins_extra_keybinds.tertiary"
+  },
+"entity_action": {
+  "type": "origins:and",
+  "actions": [
+    {
+      "type": "origins:execute_command",
+      "command": "/acme add human @s"
+    },
+    {
+      "type": "origins:execute_command",
+      "command": "title @a[distance=128] actionbar {\"translate\":\"power.forgeownfate.race/human/v2/acme_human.activated\",\"color\":\"purple\"}"
+    }
+  ]
+}
+}

@@ -1,0 +1,428 @@
+{
+    "type": "origins:multiple",
+
+    "resource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 120,
+        "start_value": 0,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
+            "bar_index": 24,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trade_resource",
+                "comparison": ">",
+                "compare_to": 0
+            }
+        }
+    },
+
+    "resource_drain": {
+        "type": "origins:action_over_time",
+        "interval": 1,
+        "entity_action": {
+            "type": "origins:if_else",
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trade_resource",
+                "comparison": ">",
+                "compare_to": 0
+            },
+            "if_action": {
+                "type": "origins:change_resource",
+                "resource": "forgeownfate:race/villager/trade_resource",
+                "change": -1,
+                "operation": "add"
+            }
+        }
+    },
+
+    "sleep": {
+        "type": "origins:action_on_wake_up",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "change": 0,
+            "operation": "set"
+        }
+    },
+
+    "trades": {
+        "type": "origins:active_self",
+        "cooldown": 20,
+        "hud_render": {
+            "should_render": false
+        },
+        "key": {
+            "key": "key.origins.primary_active",
+            "continuous": false
+        },
+        "entity_action": {
+            "type": "origins:if_else",
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trade_resource",
+                "comparison": "<=",
+                "compare_to": 0
+            },
+            "if_action": {
+                "type": "origins:if_else_list",
+                "actions": [
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:blast_furnace"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/armorer.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_armorer player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:smoker"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/butcher.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_butcher player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:cartography_table"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/cartographer.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_cartographer player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:brewing_stand"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/cleric.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_cleric player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:composter"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/farmer.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_farmer player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:barrel"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/fisher.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_fisherman player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:fletching_table"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/fletcher.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_fletcher player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:cauldron"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/leatherworker.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_leatherworker player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:lectern"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/librarian.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_librarian player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:stonecutter"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/mason.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_mason player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:loom"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/shepherd.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_shepherd player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:smithing_table"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/toolsmith.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_toolsmith player @s" }
+                        ]}
+                    },
+                    {
+                        "condition": {
+                            "type": "origins:command",
+                            "comparison": ">=",
+                            "compare_to": 1,
+                            "command": "execute if block ~ ~-1 ~ minecraft:grindstone"
+                        },
+                        "action": { "type": "origins:and", "actions": [
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/armorer_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/butcher_resource",       "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cartographer_resource",  "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/cleric_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/farmer_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fisher_resource",        "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/fletcher_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/leatherworker_resource", "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/librarian_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/mason_resource",         "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/shepherd_resource",      "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/toolsmith_resource",     "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 0, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",   "change": 1, "operation": "set" },
+                            { "type": "origins:change_resource", "resource": "forgeownfate:race/villager/trade_resource",                "change": 120, "operation": "set" },
+                            { "type": "origins:execute_command", "command": "title @s actionbar {\"translate\":\"power.forgeownfate.race/villager/trades/weaponsmith.activated\",\"color\":\"green\"}" },
+                            { "type": "origins:execute_command", "command": "playsound minecraft:entity.villager.work_weaponsmith player @s" }
+                        ]}
+                    }
+                ]
+            }
+        }
+    }
+}

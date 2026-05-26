@@ -1,0 +1,22 @@
+{
+    "type": "origins:multiple",
+    "slow": {
+        "type": "origins:modify_break_speed",
+        "modifier": {
+            "id": "forgeownfate:fast_breaking_speed",
+            "operation": "multiply_base",
+            "value": -0.2
+        }
+    },
+    "long": {
+        "type": "origins:attribute",
+        "modifiers": [
+            {
+                "attribute": "reach-entity-attributes:reach",
+                "operation": "addition",
+                "value": 1,
+                "id": "forgeownfate:incressed_block_range"
+            }
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "powers": [
+    "forgeownfate:backstory/thief_core"
+  ],
+  "icon": {
+    "item": "minecraft:leather_boots"
+  },
+  "unchoosable": false,
+  "order": 1,
+  "impact": 0
+}

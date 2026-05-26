@@ -1,0 +1,58 @@
+{
+	"type": "origins:active_self",
+	"cooldown": 10,
+	"hud_render": {
+		"should_render": false
+	},
+	"key": {
+		"key": "key.origins.primary_active"
+	},
+	"condition":{
+		"type": "origins:and",
+		"conditions": [
+			{
+				"type": "origins:equipped_item",
+				"equipment_slot": "mainhand",
+				"item_condition": {
+					"type": "origins:and",
+					"conditions": [
+						{
+							"type": "origins:ingredient",
+							"ingredient": {
+								"item": "minecraft:emerald"
+							}
+						},
+						{
+							"type": "origins:amount",
+							"comparison": ">=",
+							"compare_to": 15
+						}
+					]
+				}
+			},
+			{
+				"type": "origins:command",
+				"command": "execute if entity @e[type=#raiders,distance=..16,tag=!tame_raider]",
+				"comparison": ">=",
+				"compare_to": 1
+			}
+		]
+	},
+	"entity_action": {
+			"type": "origins:and",
+			"actions": [
+				{
+					"type": "origins:equipped_item_action",
+					"equipment_slot": "mainhand",
+					"action": {
+						"type": "origins:consume",
+						"amount": 15
+					}
+				},
+				{
+					"type": "origins:execute_command",
+					"command": "function forgeownfate:race/illager/pet"
+				}
+			]
+	}
+}

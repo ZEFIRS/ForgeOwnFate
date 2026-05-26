@@ -1,0 +1,228 @@
+{
+  "type": "origins:multiple",
+  "none": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:none\"}}" }
+      ]
+    }
+  },
+  "nitwit": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/nitwit"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:nitwit\"}}" }
+      ]
+    }
+  },
+  "armorer": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/armorer"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:armorer\"}}" }
+      ]
+    }
+  },
+  "butcher": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/butcher"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:butcher\"}}" }
+      ]
+    }
+  },
+  "cartographer": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/cartographer"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:cartographer\"}}" }
+      ]
+    }
+  },
+  "cleric": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/cleric"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:cleric\"}}" }
+      ]
+    }
+  },
+  "farmer": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/farmer"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:farmer\"}}" }
+      ]
+    }
+  },
+  "fisherman": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/fisherman"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:fisherman\"}}" }
+      ]
+    }
+  },
+  "fletcher": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/fletcher"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:fletcher\"}}" }
+      ]
+    }
+  },
+  "leatherworker": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/leatherworker"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:leatherworker\"}}" }
+      ]
+    }
+  },
+  "librarian": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/librarian"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:librarian\"}}" }
+      ]
+    }
+  },
+  "mason": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/mason"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:mason\"}}" }
+      ]
+    }
+  },
+  "shepherd": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/shepherd"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:shepherd\"}}" }
+      ]
+    }
+  },
+  "toolsmith": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/toolsmith"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:toolsmith\"}}" }
+      ]
+    }
+  },
+  "weaponsmith": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 0,
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "loot spawn ~ ~ ~ loot forgeownfate:race/illager/villager_v2_loot/weaponsmith"
+    },
+    "target_condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:entity_type", "entity_type": "minecraft:villager" },
+        { "type": "origins:nbt", "nbt": "{VillagerData:{profession:\"minecraft:weaponsmith\"}}" }
+      ]
+    }
+  }
+}

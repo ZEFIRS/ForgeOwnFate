@@ -1,0 +1,26 @@
+{
+	"type":"origins:recipe",
+	"recipe":{
+		"id":"forgeownfate:totem",
+		"type":"minecraft:crafting_shaped",
+		"pattern":[
+			" E ",
+			"#A#",
+			" # "
+		],
+		"key":{
+			"#":{
+				"item":"minecraft:gold_ingot"
+			},
+			"A":{
+				"item":"minecraft:enchanted_golden_apple"
+			},
+			"E":{
+				"item":"minecraft:emerald"
+			}
+		},
+		"result":{
+			"item":"minecraft:totem_of_undying"
+		}
+	}
+}

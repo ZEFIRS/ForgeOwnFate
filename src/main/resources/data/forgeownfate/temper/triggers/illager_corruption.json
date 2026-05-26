@@ -1,0 +1,8 @@
+{
+  "_comment": "Placeholder trigger descriptor — defines when an Illager qualifies for Tempering.",
+  "trigger_id": "forgeownfate:illager_corruption",
+  "base_race": "forgeownfate:illager",
+  "target_race": "forgeownfate:illager_v2",
+  "conditions": [],
+  "enabled": false
+}

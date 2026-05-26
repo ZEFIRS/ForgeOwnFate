@@ -1,0 +1,27 @@
+{
+  "type": "origins:multiple",
+  "base_damage_bonus": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "addition",
+      "value": 6,
+      "name": "ForgeOwnFate piglin hp base"
+    }
+  },
+  "nether_damage_bonus": {
+    "type": "origins:conditioned_attribute",
+    "modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "addition",
+        "value": 6,
+        "id": "forgeownfate:piglin_nether_hp_bonus"
+      }
+    ],
+    "condition": {
+      "type": "origins:dimension",
+      "dimension": "minecraft:the_nether"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forgeownfate:piglin_screech",
+  "hidden": true,
+  "condition": {
+    "type": "origins:resource",
+    "resource": "forgeownfate:race/piglin/screech_resource",
+    "comparison": ">",
+    "compare_to": 0
+  }
+}

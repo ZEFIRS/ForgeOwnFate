@@ -1,0 +1,30 @@
+{
+  "type": "origins:multiple",
+  "endurance": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:endurance",
+      "operation": "addition",
+      "value": 10.0,
+      "name": "ForgeOwnFate Human Endurance"
+    }
+  },
+  "intelligence": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:intelligence",
+      "operation": "addition",
+      "value": 6.0,
+      "name": "ForgeOwnFate Human Intelligence"
+    }
+  },
+  "tenacity": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "arrogantskills:tenacity",
+      "operation": "addition",
+      "value": 4.0,
+      "name": "ForgeOwnFate Human Tenacity"
+    }
+  }
+}

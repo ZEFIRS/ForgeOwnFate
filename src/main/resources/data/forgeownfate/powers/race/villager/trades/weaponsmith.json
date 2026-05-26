@@ -1,0 +1,171 @@
+{
+	"type": "origins:multiple",
+	"resource": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+            "bar_index": 1,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",
+                "compare_to": 1,
+                "comparison": "=="
+            }
+        }
+	},
+    "trade_lost": {
+        "type": "origins:action_over_time",
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",
+            "change": 0,
+            "operation": "set"
+        },
+        "interval": 1,
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trade_resource",
+            "compare_to": 0,
+            "comparison": "=="
+        }
+    },
+	"sword": {
+		"type": "origins:modify_crafting",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"tag": "forgeownfate:sword"
+			}
+		},
+		"item_action_after_crafting": {
+            "type": "origins:choice",
+            "actions": [
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:tiny_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:shoddy_weapon"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:ruthless_weapon"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:physic_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:large_weapon"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:keen_weapon"},
+                    "weight": 2
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:godly_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:forceful_weapon"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:dud"},
+                    "weight": 50
+                }
+            ]
+		},
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+	},
+    "axe": {
+		"type": "origins:modify_crafting",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"tag": "forgeownfate:axe"
+			}
+		},
+		"item_action_after_crafting": {
+            "type": "origins:choice",
+            "actions": [
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:tiny_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:shoddy_weapon"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:ruthless_weapon"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:physic_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:strong_weapon_axe"},
+                    "weight": 1
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:large_weapon"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:keen_weapon"},
+                    "weight": 2
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:godly_weapon"},
+                    "weight": 3
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:forceful_weapon"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:manic_tool"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:mystic_tool"},
+                    "weight": 5
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:frenzying_tool"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:long_tool"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:deadly_tool"},
+                    "weight": 10
+                },
+                {
+                    "element": {"type": "origins:modify", "modifier": "forgeownfate:dud"},
+                    "weight": 50
+                }
+            ]
+		},
+        "condition": {
+            "type": "origins:resource",
+            "resource": "forgeownfate:race/villager/trades/weaponsmith_resource",
+            "compare_to": 1,
+            "comparison": "=="
+        }
+	}
+}
